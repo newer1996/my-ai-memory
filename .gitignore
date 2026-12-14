@@ -7,3 +7,6 @@ desktop.ini
 __pycache__/
 .env
 *.secret
+# 原始聊天流水账默认只在本地导出供提炼，不推送到远端仓库（防体积膨胀与隐私泄露）
+raw-chats/*
+!raw-chats/.gitkeep

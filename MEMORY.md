@@ -1,17 +1,27 @@
-# 个人 AI 记忆与经验总索引（MEMORY）
+# 个人 AI 记忆与项目经验总索引（MEMORY）
 
-## 核心偏好
-- **沟通与文档**：聚焦整体框架、方向、功能范围与实际使用体验；禁止复杂术语和过度冗长的底层细节；保持冷静、客观、简练。
-- **PPT 汇报**：先定唯一核心结论与不可调换的叙事线；标题用判断句；版式留白克制，拒绝满屏卡片与廉价渐变。
-- **版本与记录**：每次重要代码或功能修改后，同步更新项目说明文档并递增版本号。
+> 本仓库用于跨电脑共享个人协作偏好、分项目避坑经验与高价值架构选型。遵循「四不留原则」：不留一次性事务、不留过时版本细节、不留重复记录、不留任何密钥隐私。
 
-## 高频踩坑
-- **只改提示词不跑测评**：系统提示词或规则改动后，必须用代表性样本实测验证，避免引发连锁回归。
-- **多通道重复数据导致反馈震荡**：云端自动对账若存在重复副本，必须做防翻转保护，避免污染分类学习库。
+## 一、核心偏好与跨项目铁律
+- **沟通与文档**：聚焦整体框架、方向、功能范围与实际使用体验；禁止复杂术语和过度冗长的底层细节；表达冷静、客观、简练。
+- **工程原则**：优先精准完整修改、局部严谨整体轻量；修改功能后同步更新说明文档并递增版本号；重要改动必须实测验证再汇报。
+- **PPT 汇报**：先定唯一核心结论与不可调换的叙事线；标题用判断句；留白克制，拒绝满屏卡片与廉价渐变。
+- **防回归红线**：改提示词或核心规则前先跑验证；后台服务坚持正规守护进程托管，不用临时终端顶替；不把任何密钥/Token 写入仓库。
 
-## 近期重点经验与架构沉淀（第二类精选）
-- [企业 AI 落地的八层架构与测评](./lessons/enterprise-ai-8-layer-architecture.md) — 从模型接入到权限、护栏、成本路由与改动前测评的完整对照清单
-- [本地知识库路线对比：SAG2 vs WeKnora](./lessons/local-kb-sag2-vs-weknora.md) — 纯关键词轻量方案与混合检索+权限管理方案的选型边界
+## 二、分项目经验与避坑档案（`projects/`）
+- [工作站 AI 基础设施与模型网关](./projects/workstation-infra.md) — WSL2 systemd 托管、源码与运行分离陷阱、Copilot API 401 刷新、WeKnora 全局模型与 Rerank、Ollama 显存共处
+- [xhs2me 个人信息集散中枢](./projects/xhs2me.md) — 小红书 `xsec_token` 抓取、Windows DPAPI 同用户运行铁律、Power Automate 通道隔离、快照防震荡与零废话结构化
+- [WeKnora Drop 知识传输助手](./projects/weknora-drop.md) — Tauri v2 双空间隔离、四维智能筛选与防误杀红线、小白化极简交互
+- [数字员工项目（ther_DP & more_DP）](./projects/digital-employees.md) — 共享目录直读根治 413 超限、目录路径自动解析元数据、内部系统登录态复用
+- [Knowledge Factory 与 AIHOT 情报站](./projects/knowledge-factory-and-aihot.md) — KGS-V2 评分门槛、人机分工原则、Phase 1/2 演进边界
+- [内网效率工具与自动化](./projects/internal-automation.md) — 跨网段局域网桥接、无感桌面体验原则、基于 `rea` 的内部流程自动化
+
+## 三、跨项目通用技术选型与方法论（`lessons/`）
+- [企业 AI 落地的八层架构与测评](./lessons/enterprise-ai-8-layer-architecture.md) — 模型接入到权限、护栏、成本路由与改动前测评的完整对照清单
+- [本地知识库路线对比：SAG2 vs WeKnora](./lessons/local-kb-sag2-vs-weknora.md) — 轻量关键词方案与混合检索+权限管理方案的选型边界
 - [本地文档解析备选：PaddleOCR-VL-1.8 评估](./lessons/paddleocr-vl-1.8-doc-parsing.md) — 轻量开源解析模型的能力亮点与评论区实测局限
 - [减少 AI Agent 浪费 Token 的 4 个插件](./lessons/ai-agent-token-saving-plugins.md) — 写前查复用（Ponytail）与项目图谱化（Graphify）的省额度思路
 - [微信本地只读接入方案：wechat-readonly-mcp](./lessons/wechat-readonly-mcp-notes.md) — 纯本地只读解码微信 4.x 聊天/语音/截图的未来接入备选
+
+## 四、高频命令速查（`snippets/`）
+- [工作站高频运维命令速查](./snippets/workstation-commands.md) — WSL 服务管理、局域网端口转发刷新、xhs2me 扫码与跨机同步命令
