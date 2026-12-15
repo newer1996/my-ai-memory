@@ -14,9 +14,13 @@
 - [WeKnora Drop 知识传输助手](./projects/weknora-drop.md) — Tauri v2 双空间隔离、四维智能筛选与防误杀红线、小白化极简交互
 - [数字员工项目（ther_DP & more_DP）](./projects/digital-employees.md) — 共享目录直读根治 413 超限、目录路径自动解析元数据、内部系统登录态复用
 - [Knowledge Factory 与 AIHOT 情报站](./projects/knowledge-factory-and-aihot.md) — KGS-V2 评分门槛、人机分工原则、Phase 1/2 演进边界
-- [内网效率工具与自动化](./projects/internal-automation.md) — 跨网段局域网桥接、无感桌面体验原则、基于 `rea` 的内部流程自动化
+- [内网效率工具与自动化](./projects/internal-automation.md) — 跨网段局域网桥接、纯黑防锁屏挂机（keepscreen）、定时预约避坑与 `rea` 自动化
+- [ThermalDB 向 WeKnora 分类知识库迁移](./projects/thermaldb-weknora-migration.md) — 只读盘点与试点验收、关闭图谱/Wiki 防万级队列拥堵、目录结构无损还原
+- [DTP_TA 自动化散热测试与 ThermalDesk](./projects/dtp-ta-thermaldesk.md) — 单机离线三步落地、企业杀软拦截下改免编译 PowerShell 本地启动版
+- [挥拍日记微信小程序（wx-badmintion-diary）](./projects/wx-badmintion-diary.md) — 同活动按场地分组、赛后费用分摊与草稿同步、清缓存增量恢复与编码防乱码
 
 ## 三、跨项目通用技术选型与方法论（`lessons/`）
+- [台式机 CPU 与 SSD 风扇温控曲线设计方法论](./lessons/cpu-ssd-fan-curve-design.md) — 开环响应视角、Nuvoton 环温补偿与单曲线折中、按实测功耗与多盘 MAX 控温
 - [企业 AI 落地的八层架构与测评](./lessons/enterprise-ai-8-layer-architecture.md) — 模型接入到权限、护栏、成本路由与改动前测评的完整对照清单
 - [本地知识库路线对比：SAG2 vs WeKnora](./lessons/local-kb-sag2-vs-weknora.md) — 轻量关键词方案与混合检索+权限管理方案的选型边界
 - [本地文档解析备选：PaddleOCR-VL-1.8 评估](./lessons/paddleocr-vl-1.8-doc-parsing.md) — 轻量开源解析模型的能力亮点与评论区实测局限
