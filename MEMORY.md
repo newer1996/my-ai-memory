@@ -21,6 +21,7 @@
 
 ## 三、跨项目通用技术选型与方法论（`lessons/`）
 - [台式机 CPU 与 SSD 风扇温控曲线设计方法论](./lessons/cpu-ssd-fan-curve-design.md) — 开环响应视角、Nuvoton 环温补偿与单曲线折中、按实测功耗与多盘 MAX 控温
+- [轴流风扇叶尖间隙物理账本与内部专利交底书评审方法论](./lessons/axial-fan-tip-clearance-and-patent-idf.md) — 3000 rpm PBT 间隙预算拆解、PBT 局部植丝替代 PPS 破局思路、去 AI 味评审交底书与 Word 落盘避坑
 - [企业 AI 落地的八层架构与测评](./lessons/enterprise-ai-8-layer-architecture.md) — 模型接入到权限、护栏、成本路由与改动前测评的完整对照清单
 - [本地知识库路线对比：SAG2 vs WeKnora](./lessons/local-kb-sag2-vs-weknora.md) — 轻量关键词方案与混合检索+权限管理方案的选型边界
 - [本地文档解析备选：PaddleOCR-VL-1.8 评估](./lessons/paddleocr-vl-1.8-doc-parsing.md) — 轻量开源解析模型的能力亮点与评论区实测局限
